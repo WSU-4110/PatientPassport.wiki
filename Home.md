@@ -1,1 +1,2 @@
-Welcome to the PatientPassport wiki!
+# Welcome to the PatientPassport wiki!
+* [Meeting Logs](https://github.com/WSU-4110/PatientPassport/wiki/Meeting-Logs)
