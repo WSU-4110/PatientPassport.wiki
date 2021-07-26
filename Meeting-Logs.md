@@ -12,3 +12,5 @@
 | 6/22 | 4:30pm | 6:00pm | 90min | Sprint 1 Retrospective, SCRUM Meeting, Sprint 2 Planning | Set up a plan for sprint 2, determined what to focus on, divided up tasks between group members |
 | 6/29 | 4:30pm | 6:00pm | 90min | SCRUM Meeting, Sprint 2 Discussion | Discussed current accomplishments in sprint 2, current issues, and our plans moving forward |
 | 7/6 | 3:00pm | 4:30pm | 90min | Final Prep for Presentation 3 | Finalized sprint 2 features, prepared for presentation 3 by dividing up talking points to each group member |
+| 7/13 | 4:30pm | 6:00pm | 90min | SCRUM Meeting, Sprint 3 Planning | Set up a plan for sprint 3, determined what is needed to be focused on and finished, assigned tasks to each group members | 
+| 7/20 | 4:30pm | 6:00pm | 90min | SCRUM Meeting, Sprint 3 Discussion | Discussed what has been accomplished in sprint 3, figuring out what still needs to be finished and perfected for the project launch | 
